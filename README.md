@@ -70,16 +70,11 @@ Dikembangkan sebagai proyek akademik / portfolio untuk memenuhi kebutuhan pembel
 
 | Halaman | Preview |
 |--------|---------|
-| 🏠 Beranda | ![Home](<img width="2521" height="1281" alt="image" src="https://github.com/user-attachments/assets/409fcb35-b64c-4b7f-a155-c3794153cd44" />
-) |
-| 🚗 Daftar Mobil | ![Daftar Mobil](<img width="2520" height="1403" alt="image" src="https://github.com/user-attachments/assets/bb168724-e749-4729-9c6a-10a9e0023d42" />
-) |
-| 🔐 Login | ![Login](<img width="605" height="492" alt="image" src="https://github.com/user-attachments/assets/a4b4f75c-9346-489c-9758-87615887587c" />
-) |
-| 🧑‍💼 Dashboard Admin | ![Dashboard](<img width="2544" height="1403" alt="image" src="https://github.com/user-attachments/assets/1fe9f8a9-bc01-4b13-9d04-fec56faad93b" />
-) |
-| 👤 Dashboard User | ![Dashboard User](<img width="2543" height="1405" alt="image" src="https://github.com/user-attachments/assets/33c87de2-b674-4d42-a3f4-fea639997268" />
-) |
+| 🏠 Beranda |<img width="2521" height="1281" alt="image" src="https://github.com/user-attachments/assets/409fcb35-b64c-4b7f-a155-c3794153cd44" />
+| 🚗 Daftar Mobil |<img width="2520" height="1403" alt="image" src="https://github.com/user-attachments/assets/bb168724-e749-4729-9c6a-10a9e0023d42" />
+| 🔐 Login |<img width="605" height="492" alt="image" src="https://github.com/user-attachments/assets/a4b4f75c-9346-489c-9758-87615887587c" />
+| 🧑‍💼 Dashboard Admin |<img width="2544" height="1403" alt="image" src="https://github.com/user-attachments/assets/1fe9f8a9-bc01-4b13-9d04-fec56faad93b" />
+| 👤 Dashboard User |<img width="2543" height="1405" alt="image" src="https://github.com/user-attachments/assets/33c87de2-b674-4d42-a3f4-fea639997268" />
 
 ---
 
